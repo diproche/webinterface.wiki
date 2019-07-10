@@ -17,6 +17,18 @@ The **arity** (Arität) of a [function](https://github.com/diproche/webinterface
 
 Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a [Spielwiese](https://github.com/diproche/webinterface/wiki/Glossary#Spielwiese) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system
 
+## Code (Attribute)
+
+**Code** is an attribute of an [Issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It stands for the kind of issue that occured. The different possible kinds of issues currently are:
+* BRACKET_UNDERCLOSING
+* BRACKET_OVERCLOSING
+* EMPTY_BRACKET
+* INVALID_WORD
+* MISSING_CONNECTOR
+* MISSING_STATEMENT_INSIDE
+* MISSING_STATEMENT_AFTER_NEGATION
+* UNVERIFIED_LINE
+
 ## Constant
 
 A **constant** (Konstante) in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a [function](https://github.com/diproche/webinterface/wiki/Glossary#Function) with [arity](https://github.com/diproche/webinterface/wiki/Glossary#termvaluation) 0.
@@ -43,9 +55,40 @@ A **function** (Funktion) in Logic and by extension in the [Diproche](https://gi
 
 A **goal** (Ziel) in the [Diproche][https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
+## Issue
+
+An **issue** (Problem) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is an interface with which a mistake of any kind made by the user can be saved in a systematical way. It can be found in the file Issue.ts. It has one optional and three necessary attributes:
+* [severity](https://github.com/diproche/webinterface/wiki/Glossary#Severity): string
+* [code](https://github.com/diproche/webinterface/wiki/Glossary#Code): string
+* [position](https://github.com/diproche/webinterface/wiki/Glossary#Position): Position (optional)
+* [message](https://github.com/diproche/webinterface/wiki/Glossary#Message): string
+
+## Message
+
+**message** (Nachricht) is one of the attributes of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It is a string which tells the user what his mistake was and where he can find it. It should be as constructive as possible.
+
+## Position (Attribute)
+
+**position** is one of the attributes of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It is of type [Position](https://github.com/diproche/webinterface/wiki/Glossary#Position).
+
+## Position (Interface)
+
+**Position** is an interface in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system consisting of two arguments:
+* fromIndex: number - the index at which a mistake starts
+* toIndex: number - the index at which a mistake ends
+
 ## Predicate
 
 A **predicate** (Prädikat) in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a [function](https://github.com/diproche/webinterface/wiki/Glossary#Function) having as codomain the truthvalues 0 (false) and 1 (true).
+
+## Severity (Attribute)
+
+The **severity** (Schwere) of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue) is a string stating how severe the issue is. It can take one of the following values:
+* ERROR
+* FATALERROR
+* HINT
+* WARNING
+
 
 ## Spielwiese
 
