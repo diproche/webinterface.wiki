@@ -34,3 +34,10 @@ A task in the Diproche system consists of a goal that should be proved. Furtherm
 An example for a task would be: Prove the Pythagorean Theorem.
 
 An example of a well-formed task with the same goal would be: Let ABC be a right triangle with sides a, b, c. Prove the Pythagorean Theorem.
+
+## Webinterface
+
+The webinterface in the Diproche system refers to the interface of the webapplication. It aims to be
+* helpful 
+* intuitive
+* user friendly
