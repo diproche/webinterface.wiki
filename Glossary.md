@@ -27,6 +27,10 @@ An **exercise** (Übungsaufgabe) is a (well-formed) task in the Diproche system.
 
 A **goal** (Ziel) in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
+## Spielwiese
+
+A **Spielwiese** (playground) in the Diproche system is a collection of tasks that all belong to the same topic. It also has a name.
+
 ## Task
 
 A **task** (Aufgabe) in the Diproche system consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
