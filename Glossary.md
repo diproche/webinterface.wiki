@@ -21,6 +21,12 @@ An **example** is a combination of an exercise and an explanation on how to solv
 
 ## Exercise
 
-An **exercise** is a well-formed task in the Diproche system. It states a set of axioms and a clear goal. Since Diproche is a system for proof checking the goal should always be to formulate a correct proof for proving a concrete theorem.
+An **exercise** is a (well-formed) task in the Diproche system. It can also state limitations regarding the proof technique or give hints a priori.
 
+## Task
 
+A task consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
+
+An example for a task would be: Prove the Pythagorean Theorem.
+
+An example of a well-formed task with the same goal would be: Let ABC be a right triangle with sides a, b, c. Prove the Pythagorean Theorem.
