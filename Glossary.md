@@ -58,18 +58,18 @@ A **goal** (Ziel) in the [Diproche][https://github.com/diproche/webinterface/wik
 ## Issue
 
 An **issue** (Problem) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is an interface with which a mistake of any kind made by the user can be saved in a systematical way. It can be found in the file Issue.ts. It has one optional and three necessary attributes:
-* [severity](https://github.com/diproche/webinterface/wiki/Glossary#Severity): string
-* [code](https://github.com/diproche/webinterface/wiki/Glossary#Code): string
-* [position](https://github.com/diproche/webinterface/wiki/Glossary#Position): Position (optional)
-* [message](https://github.com/diproche/webinterface/wiki/Glossary#Message): string
+* [severity](https://github.com/diproche/webinterface/wiki/Glossary#severity-attribute): string
+* [code](https://github.com/diproche/webinterface/wiki/Glossary#Code-attribute): string
+* [position](https://github.com/diproche/webinterface/wiki/Glossary#Position-attribute): Position (optional)
+* [message](https://github.com/diproche/webinterface/wiki/Glossary#Message-attribute): string
 
-## Message
+## Message (Attribute)
 
 **message** (Nachricht) is one of the attributes of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It is a string which tells the user what his mistake was and where he can find it. It should be as constructive as possible.
 
 ## Position (Attribute)
 
-**position** is one of the attributes of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It is of type [Position](https://github.com/diproche/webinterface/wiki/Glossary#Position).
+**position** is one of the attributes of an [issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It is of type [Position](https://github.com/diproche/webinterface/wiki/Glossary#Position-interface).
 
 ## Position (Interface)
 
