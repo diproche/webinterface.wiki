@@ -39,6 +39,11 @@ An example for a task would be: Prove the Pythagorean Theorem.
 
 An example of a well-formed task with the same goal would be: Let ABC be a right triangle with sides a, b, c. Prove the Pythagorean Theorem.
 
+## Termvaluation
+
+A **termvaluation** of a term in Logic and therefore in the Diproche system is a function that associates a term with a concrete value. For example:
+Given the fact, that the predicate `female(anna)` returns true, then a termvaluation of `female(x)` would be `female(anna)`.
+
 ## Webinterface
 
 The **webinterface** in the Diproche system refers to the interface of the webapplication. It aims to be
