@@ -41,7 +41,7 @@ A **function** (Funktion) in Logic and by extension in the [Diproche](https://gi
 
 ## Goal
 
-A **goal** (Ziel) in the [Diproche]8https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
+A **goal** (Ziel) in the [Diproche][https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
 ## Predicate
 
