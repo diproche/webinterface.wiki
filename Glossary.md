@@ -19,7 +19,7 @@ Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a [Spielwiese](htt
 
 ## Constant
 
-A **constant** (Konstante) in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a [function](https://github.com/diproche/webinterface/wiki/Glossary#Function) with arity 0.
+A **constant** (Konstante) in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a [function](https://github.com/diproche/webinterface/wiki/Glossary#Function) with [arity](https://github.com/diproche/webinterface/wiki/Glossary#termvaluation) 0.
 
 ## Diproche
 
