@@ -13,6 +13,10 @@ The glossary will be in alphabetical order.
 
 The **arity** (Arität) of a function _f_ in Logic and by extension in the Diproche-system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the arity additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
 
+## Constant
+
+A **constant** (Konstante) is a function with arity 0.
+
 ## Diproche
 
 **Diproche** stands for "Didactical Proof Checking". It has the goal to check proofs for mathematical propositions that are formulated in natural language in a controlled way.
@@ -29,7 +33,7 @@ An **exercise** (Übungsaufgabe) is a (well-formed) task in the Diproche system.
 
 ## Function
 
-A **function** (Funktion) in Logic and by extension in the Diproche system is a mapping that takes some amount of elements of a domain and maps them to a single element of a codomain. If the function does not need any elements it is also called a **constant**.
+A **function** (Funktion) in Logic and by extension in the Diproche system is a mapping that takes some amount of elements of a domain and maps them to a single element of a codomain. If the function does not need any elements it is also called a constant.
 
 ## Goal
 
