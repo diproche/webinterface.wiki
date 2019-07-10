@@ -15,19 +15,19 @@ The **arity** (Arität) of a [function](https://github.com/diproche/webinterface
 
 ## Aussagenlogisches Beweisen
 
-Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a [Spielwiese](https://github.com/diproche/webinterface/wiki/Glossary#Spielwiese) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system
+Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a [Spielwiese](https://github.com/diproche/webinterface/wiki/Glossary#Spielwiese) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system.
 
 ## Code (Attribute)
 
 **Code** is an attribute of an [Issue](https://github.com/diproche/webinterface/wiki/Glossary#Issue). It stands for the kind of issue that occured. The different possible kinds of issues currently are:
-* BRACKET_UNDERCLOSING
-* BRACKET_OVERCLOSING
-* EMPTY_BRACKET
-* INVALID_WORD
-* MISSING_CONNECTOR
-* MISSING_STATEMENT_INSIDE
-* MISSING_STATEMENT_AFTER_NEGATION
-* UNVERIFIED_LINE
+* BRACKET_UNDERCLOSING - When at least one open bracket is not closed
+* BRACKET_OVERCLOSING - When at least one bracket that is closed is not opened
+* EMPTY_BRACKET - When a bracket contains nothing or any amount of Whitespaces
+* INVALID_WORD - When a word is not allowed to be used
+* MISSING_CONNECTOR - When a boolean connective is missing
+* MISSING_STATEMENT_INSIDE - Please edit
+* MISSING_STATEMENT_AFTER_NEGATION - When there is a negation with no formula afterwards
+* UNVERIFIED_LINE - When a line of a proof can't be verified
 
 ## Constant
 
