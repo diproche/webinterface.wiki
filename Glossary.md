@@ -15,7 +15,7 @@ The **arity** (Arität) of a [function](https://github.com/diproche/webinterface
 
 ## Aussagenlogisches Beweisen
 
-Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a [Spielwiese](https://github.com/diproche/webinterface/wiki/Glossary#Spielwiese) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system.
+**Aussagenlogisches Beweisen** (Proofs in Propositional Logic) is a [Spielwiese](https://github.com/diproche/webinterface/wiki/Glossary#Spielwiese) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system.
 
 ## Code (Attribute)
 
