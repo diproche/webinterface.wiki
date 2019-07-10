@@ -13,6 +13,10 @@ The glossary will be in alphabetical order.
 
 The **arity** (Arität) of a function _f_ in Logic and by extension in the Diproche-system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the arity additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
 
+## Aussagenlogisches Beweisen
+
+Aussagenlogisches Beweisen (Proofs in Propositional Logic) is a Spielwiese in the Diproche system
+
 ## Constant
 
 A **constant** (Konstante) is a function with arity 0.
