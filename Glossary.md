@@ -3,7 +3,7 @@
 In the following you can find a listing of some technichal and project related terms. This list does not claim to be complete, so any recommendation for extending it is welcome.
 
 The terms themselves will mostly be in english with their german equivalent being mentioned at least once.
-For certain terms mostly the german term will be used and the english equivalent will be mentioned at least ones. This is because some terms (mostly the GUI-related ones) will be displayed to the user in german.
+For certain terms mostly the german term will be used and the english equivalent will be mentioned at least once. This is because some terms (mostly the GUI-related ones) will be displayed to the user in german. If none equivalent is mentioned then the term can be used equivalently in both languages.
 
 The glossary will be in alphabetical order.
 
@@ -38,6 +38,12 @@ A **task** (Aufgabe) in the Diproche system consists of a goal that should be pr
 An example for a task would be: Prove the Pythagorean Theorem.
 
 An example of a well-formed task with the same goal would be: Let ABC be a right triangle with sides a, b, c. Prove the Pythagorean Theorem.
+
+## Term
+
+A **term** is recursively defined by:
+* Every variable is a term
+* If _t1, t2, ..., tn_ are terms, then so is _f(t1, t2, ..., t_n)_ if _f_ has arity _n_.
 
 ## Termvaluation
 
