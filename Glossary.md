@@ -11,7 +11,7 @@ The glossary will be in alphabetical order.
 
 ## Arity
 
-The **arity** of a function _f_ in Logic and by extension in the Diproche-system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the arity additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
+The **arity** (Arität) of a function _f_ in Logic and by extension in the Diproche-system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the arity additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
 
 ## Diproche
 
@@ -27,9 +27,17 @@ An **example** (Beispiel) in the Diproche system is a combination of an exercise
 
 An **exercise** (Übungsaufgabe) is a (well-formed) task in the Diproche system. It can also state limitations regarding the proof technique or give hints a priori.
 
+## Function
+
+A **function** (Funktion) in Logic and by extension in the Diproche system is a mapping that takes some amount of elements of a domain and maps them to a single element of a codomain. If the function does not need any elements it is also called a **constant**.
+
 ## Goal
 
 A **goal** (Ziel) in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
+
+## Predicate
+
+A **predicate** (Prädikat) in Logic and by extension in the Diproche system is a function having as codomain the truthvalues 0 (false) and 1 (true).
 
 ## Spielwiese
 
