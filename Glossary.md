@@ -66,6 +66,10 @@ A **term** is recursively defined by:
 A **termvaluation** of a term in Logic and therefore in the Diproche system is a function that associates a term with a concrete value. For example:
 Given the fact, that the predicate `female(anna)` returns true, then a termvaluation of `female(x)` would be `female(anna)`.
 
+## Vocabulary Checker
+
+The **vocabulary checker** (Vokabularprüfer) is a component of the Diproche system. It detects, if the user uses a word he is not allowed to used. The checker consists of everything in the file detectWrongSyntax.ts. All allowed words can be found in the file allowedVocab.json.
+
 ## Webinterface
 
 The **webinterface** in the Diproche system refers to the interface of the webapplication. It aims to be
