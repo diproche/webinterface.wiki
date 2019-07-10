@@ -25,11 +25,11 @@ An **exercise** is a (well-formed) task in the Diproche system. It can also stat
 
 ## Goal
 
-A goal in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
+A **goal** in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
 ## Task
 
-A task in the Diproche system consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
+A **task** in the Diproche system consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
 
 An example for a task would be: Prove the Pythagorean Theorem.
 
@@ -37,7 +37,7 @@ An example of a well-formed task with the same goal would be: Let ABC be a right
 
 ## Webinterface
 
-The webinterface in the Diproche system refers to the interface of the webapplication. It aims to be
+The **webinterface** in the Diproche system refers to the interface of the webapplication. It aims to be
 * helpful 
 * intuitive
 * user friendly
