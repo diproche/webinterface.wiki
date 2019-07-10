@@ -55,6 +55,10 @@ A **function** (Funktion) in Logic and by extension in the [Diproche](https://gi
 
 A **goal** (Ziel) in the [Diproche][https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
+## Impressum
+
+The **impressum** is a component of the [webinterface](https://github.com/diproche/webinterface/wiki/Glossary#webinterface). There is no difference between the Impressum in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system and a common Impressum.
+
 ## Issue
 
 An **issue** (Problem) in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is an interface with which a mistake of any kind made by the user can be saved in a systematical way. It can be found in the file Issue.ts. It has one optional and three necessary attributes:
