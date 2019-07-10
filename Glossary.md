@@ -15,21 +15,21 @@ The glossary will be in alphabetical order.
 
 ## Example
 
-An **example** in the Diproche system is a combination of an exercise and an explanation on how to solve this exercise. It should teach the user to
+An **example**(Beispiel) in the Diproche system is a combination of an exercise and an explanation on how to solve this exercise. It should teach the user to
 * formulate his proofs in a correct way;
 * formulate his proofs in a way the system can read and process it.
 
 ## Exercise
 
-An **exercise** is a (well-formed) task in the Diproche system. It can also state limitations regarding the proof technique or give hints a priori.
+An **exercise**(Übungsaufgabe) is a (well-formed) task in the Diproche system. It can also state limitations regarding the proof technique or give hints a priori.
 
 ## Goal
 
-A **goal** in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
+A **goal**(Ziel) in the Diproche system is a well-formed mathematical sentence that can be proven. In this case "well-formed" refers to a well-formed formula of first order logic.
 
 ## Task
 
-A **task** in the Diproche system consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
+A **task**(Aufgabe) in the Diproche system consists of a goal that should be proved. Furthermore it is called well-formed if it also states every axiom and fact that can be used.
 
 An example for a task would be: Prove the Pythagorean Theorem.
 
