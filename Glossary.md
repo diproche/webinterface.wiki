@@ -11,7 +11,7 @@ The glossary will be in alphabetical order.
 
 ## Arity
 
-The **arity** (Arität) of a [function](https://github.com/diproche/webinterface/wiki/Glossary#termvaluation) _f_ in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the [arity](https://github.com/diproche/webinterface/wiki/Glossary#Arity) additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
+The **arity** (Arität / Stelligkeit) of a [function](https://github.com/diproche/webinterface/wiki/Glossary#termvaluation) _f_ in Logic and by extension in the [Diproche](https://github.com/diproche/webinterface/wiki/Glossary#Diproche) system is a natural number stating the amount of arguments _f_ takes as input. If the inputs can have different sorts than the [arity](https://github.com/diproche/webinterface/wiki/Glossary#Arity) additionally consists of a tuple (sort1, sort2, ..., sortn) that states which argument has to be of which sort.
 
 ## Aussagenlogisches Beweisen
 
